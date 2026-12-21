@@ -9,6 +9,7 @@
 | [0015-3sum](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0283-move-zeroes) |
@@ -37,6 +38,7 @@
 | [0015-3sum](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
