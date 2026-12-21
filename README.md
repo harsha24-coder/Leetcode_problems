@@ -10,6 +10,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0031-next-permutation) |
+| [0046-permutations](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0046-permutations) |
 | [0075-sort-colors](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0283-move-zeroes) |
@@ -130,4 +131,8 @@
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
