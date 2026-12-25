@@ -1,17 +1,14 @@
-import java.util.Arrays;
-
 class Solution {
     public boolean isAnagram(String s, String t) {
-        if (s.length() != t.length()) {
+        if(s.length() != t.length()){
             return false;
         }
+        char[] schar= s.toCharArray();
+        char[] tchar = t.toCharArray();
 
-        char[] sarr = s.toCharArray();
-        char[] tarr = t.toCharArray();
+        Arrays.sort(schar);
+        Arrays.sort(tchar);
 
-        Arrays.sort(sarr);
-        Arrays.sort(tarr);
-
-        return Arrays.equals(sarr, tarr);
+        return Arrays.equals(schar, tchar);
     }
 }
