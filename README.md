@@ -26,6 +26,7 @@
 | [1672-richest-customer-wealth](https://github.com/harsha24-coder/Leetcode_problems/tree/master/1672-richest-customer-wealth) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/harsha24-coder/Leetcode_problems/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/harsha24-coder/Leetcode_problems/tree/master/2956-find-common-elements-between-two-arrays) |
+| [3842-toggle-light-bulbs](https://github.com/harsha24-coder/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -76,6 +77,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0771-jewels-and-stones) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/harsha24-coder/Leetcode_problems/tree/master/2956-find-common-elements-between-two-arrays) |
+| [3842-toggle-light-bulbs](https://github.com/harsha24-coder/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -90,6 +92,7 @@
 | [0242-valid-anagram](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0242-valid-anagram) |
 | [0881-boats-to-save-people](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0977-squares-of-a-sorted-array) |
+| [3842-toggle-light-bulbs](https://github.com/harsha24-coder/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -144,4 +147,8 @@
 |  |
 | ------- |
 | [0046-permutations](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0046-permutations) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/harsha24-coder/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
