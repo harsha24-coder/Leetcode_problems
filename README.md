@@ -25,6 +25,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/harsha24-coder/Leetcode_problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1572-matrix-diagonal-sum](https://github.com/harsha24-coder/Leetcode_problems/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/harsha24-coder/Leetcode_problems/tree/master/1672-richest-customer-wealth) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/harsha24-coder/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/harsha24-coder/Leetcode_problems/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/harsha24-coder/Leetcode_problems/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3842-toggle-light-bulbs](https://github.com/harsha24-coder/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
@@ -69,6 +70,7 @@
 | [0680-valid-palindrome-ii](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0771-jewels-and-stones) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/harsha24-coder/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -79,6 +81,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0771-jewels-and-stones) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/harsha24-coder/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/harsha24-coder/Leetcode_problems/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3842-toggle-light-bulbs](https://github.com/harsha24-coder/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
@@ -133,6 +136,7 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/harsha24-coder/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Matrix
 |  |
 | ------- |
