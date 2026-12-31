@@ -36,6 +36,7 @@
 | [0007-reverse-integer](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0069-sqrtx) |
+| [0367-valid-perfect-square](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0367-valid-perfect-square) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/harsha24-coder/Leetcode_problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/harsha24-coder/Leetcode_problems/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 ## Two Pointers
@@ -91,6 +92,7 @@
 | [0035-search-insert-position](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0367-valid-perfect-square](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0704-binary-search) |
 ## Sorting
