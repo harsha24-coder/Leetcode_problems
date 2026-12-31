@@ -20,6 +20,7 @@
 | [0485-max-consecutive-ones](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0643-maximum-average-subarray-i) |
+| [0704-binary-search](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0704-binary-search) |
 | [0881-boats-to-save-people](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/harsha24-coder/Leetcode_problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -90,6 +91,7 @@
 | [0035-search-insert-position](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0704-binary-search](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0704-binary-search) |
 ## Sorting
 |  |
 | ------- |
