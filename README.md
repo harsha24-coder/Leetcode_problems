@@ -91,6 +91,7 @@
 | [0035-search-insert-position](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0374-guess-number-higher-or-lower](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0704-binary-search) |
 ## Sorting
 |  |
@@ -161,4 +162,8 @@
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/harsha24-coder/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
