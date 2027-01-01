@@ -17,6 +17,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0219-contains-duplicate-ii](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0303-range-sum-query-immutable) |
 | [0485-max-consecutive-ones](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
@@ -52,6 +53,7 @@
 | [0125-valid-palindrome](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0541-reverse-string-ii](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0541-reverse-string-ii) |
@@ -94,6 +96,7 @@
 | [0035-search-insert-position](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0287-find-the-duplicate-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0704-binary-search) |
@@ -170,4 +173,16 @@
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0374-guess-number-higher-or-lower) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
