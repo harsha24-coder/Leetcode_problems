@@ -15,6 +15,7 @@
 | [0046-permutations](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0046-permutations) |
 | [0075-sort-colors](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
@@ -96,6 +97,7 @@
 | [0035-search-insert-position](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0374-guess-number-higher-or-lower) |
@@ -132,6 +134,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0209-minimum-size-subarray-sum](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0219-contains-duplicate-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0643-maximum-average-subarray-i) |
 ## Newton's Method
@@ -159,6 +162,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 ## Backtracking
