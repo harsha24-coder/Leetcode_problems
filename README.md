@@ -76,6 +76,7 @@
 | [0680-valid-palindrome-ii](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0771-jewels-and-stones) |
+| [1796-second-largest-digit-in-a-string](https://github.com/harsha24-coder/Leetcode_problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/harsha24-coder/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
@@ -87,6 +88,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0771-jewels-and-stones) |
+| [1796-second-largest-digit-in-a-string](https://github.com/harsha24-coder/Leetcode_problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/harsha24-coder/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/harsha24-coder/Leetcode_problems/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3842-toggle-light-bulbs](https://github.com/harsha24-coder/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
