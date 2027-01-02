@@ -17,6 +17,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0303-range-sum-query-immutable) |
@@ -39,6 +40,7 @@
 | [0007-reverse-integer](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0367-valid-perfect-square) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/harsha24-coder/Leetcode_problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/harsha24-coder/Leetcode_problems/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -85,6 +87,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0771-jewels-and-stones) |
@@ -100,6 +103,7 @@
 | [0069-sqrtx](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0367-valid-perfect-square) |
@@ -111,6 +115,7 @@
 | [0015-3sum](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0075-sort-colors) |
 | [0242-valid-anagram](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0268-missing-number) |
 | [0881-boats-to-save-people](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0977-squares-of-a-sorted-array) |
 | [3842-toggle-light-bulbs](https://github.com/harsha24-coder/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
@@ -184,6 +189,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/harsha24-coder/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
